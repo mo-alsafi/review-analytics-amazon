@@ -1,0 +1,118 @@
+{
+    "dataset": "Amazon Reviews 2023",
+    "category": "Appliances",
+    "created_at_utc": "2026-11-27T20:37:20.614277+00:00",
+    "sample": {
+        "selection": "Deterministic hash-ranked sample",
+        "sample_size": 30000,
+        "dataset_size": 2128605
+    },
+    "language": {
+        "detector": "py3langid",
+        "minimum_alphabetic_characters": 15,
+        "normalized_score_threshold": 0.8,
+        "eligible_reviews": 29380,
+        "short_or_empty_reviews": 620,
+        "confident_language_reviews": 25005,
+        "confident_non_linguistic_reviews": 0,
+        "low_confidence_reviews": 4375,
+        "english_share_of_classified_pct": 99.304,
+        "non_english_share_of_classified_pct": 0.696,
+        "language_counts": {
+            "en": 24831,
+            "es": 174
+        }
+    },
+    "emoji": {
+        "reviews_with_emoji": 342,
+        "review_share_pct": 1.14,
+        "wilson_95_pct": {
+            "lower_pct": 1.026,
+            "upper_pct": 1.267
+        },
+        "total_emoji_occurrences": 542,
+        "unique_emoji_count": 113,
+        "top_20_emojis": [
+            {
+                "emoji": "👍",
+                "occurrences": 83
+            },
+            {
+                "emoji": "❤️",
+                "occurrences": 42
+            },
+            {
+                "emoji": "⭐",
+                "occurrences": 33
+            },
+            {
+                "emoji": "😊",
+                "occurrences": 26
+            },
+            {
+                "emoji": "😁",
+                "occurrences": 21
+            },
+            {
+                "emoji": "👌",
+                "occurrences": 17
+            },
+            {
+                "emoji": "💯",
+                "occurrences": 14
+            },
+            {
+                "emoji": "👎",
+                "occurrences": 13
+            },
+            {
+                "emoji": "😀",
+                "occurrences": 12
+            },
+            {
+                "emoji": "👍🏼",
+                "occurrences": 12
+            },
+            {
+                "emoji": "🙂",
+                "occurrences": 11
+            },
+            {
+                "emoji": "😭",
+                "occurrences": 10
+            },
+            {
+                "emoji": "😍",
+                "occurrences": 10
+            },
+            {
+                "emoji": "❤",
+                "occurrences": 9
+            },
+            {
+                "emoji": "👌🏻",
+                "occurrences": 9
+            },
+            {
+                "emoji": "😉",
+                "occurrences": 8
+            },
+            {
+                "emoji": "👍🏽",
+                "occurrences": 7
+            },
+            {
+                "emoji": "👍🏻",
+                "occurrences": 7
+            },
+            {
+                "emoji": "😡",
+                "occurrences": 6
+            },
+            {
+                "emoji": "🥰",
+                "occurrences": 6
+            }
+        ]
+    }
+}
